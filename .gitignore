@@ -221,3 +221,35 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# IDE and local environments
+.idea/
+.venv/
+.ipynb_checkpoints/
+
+# Datasets
+datasets/
+data/raw/
+data/processed/
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Experiment outputs
+runs/
+outputs/
+prediction_cache/
+
+# Large archives
+*.zip
+*.tar
+*.tar.gz
+
+# Secrets
+.env
+.env.*
+!.env.example

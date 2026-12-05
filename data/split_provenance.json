@@ -1,0 +1,24 @@
+{
+  "dataset": "CrowdHuman",
+  "seed": 42,
+  "historical_mirror_revision": "d97203da87e348ea69f7a7633a57c21a956120a6",
+  "original_manifest_sha256": "7ee3dae238d15be5daba46c2317a039ac7451a8bc89157dc2a9a6e84bcb2c644",
+  "training_annotation_sha256": "6bf241a79f19e30cf52681eab3392368bd5a534164be9272e7a808cb284d9f77",
+  "counts": {
+    "fit_ids": 13500,
+    "dev_ids": 1500,
+    "official_val_ids": 4370
+  },
+  "verification": {
+    "archived_manifest_bytes_match_across_audit_and_repgt": true,
+    "repgt_full_fit_and_dev_lists_match_original": true,
+    "unique_identifiers_within_each_partition": true,
+    "pairwise_identifier_disjointness": true,
+    "image_content_leakage_checked": false
+  },
+  "historical_sources": [
+    "CCTV_EPOCH28_COMPLETE_ANALYSIS.zip:original_transfer/split_manifest.json",
+    "CCTV_REPGT_FULL20_REPORT_20261204_164225.zip:original_split_manifest.json"
+  ],
+  "note": "Fingerprint only. Keep the original manifest privately for exact reproduction. No dataset identifiers, images or annotations are redistributed here."
+}
